@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalle del pantalón | VANTO</title>
+  <link rel="icon" type="image/webp" href="img/Logotipo-minimalista-VANTO-en-negro.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="logo" href="index.html" aria-label="Página de inicio de VANTO">
+        <img class="logo__image" src="img/Logotipo-minimalista-VANTO-en-negro.webp" alt="VANTO">
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Principal">
+        <a class="nav__link" href="index.html#top">Inicio</a>
+        <a class="nav__link" href="index.html#drill-pants">Pantalones de drill</a>
+        <a class="nav__link" href="index.html#cargo-pants">Pantalones cargo</a>
+        <a class="nav__link" href="index.html#about">Sobre nosotros</a>
+        <a class="nav__link" href="returns.html" target="_blank" rel="noopener noreferrer">Política de devoluciones</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="search-open" aria-label="Buscar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" id="cart-open" aria-label="Abrir carrito">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h15l-1.6 9.2a2 2 0 0 1-2 1.6H9.2a2 2 0 0 1-2-1.5L5.2 4H2"/><circle cx="9" cy="20.5" r="1.4"/><circle cx="18" cy="20.5" r="1.4"/></svg>
+          <span class="cart-badge" id="cart-count" hidden>0</span>
+        </button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="product-detail-page">
+    <section class="product-detail" id="product-detail" aria-live="polite"></section>
+  </main>
+
+  <section class="faq" id="faq">
+    <details class="faq__toggle">
+      <summary>Preguntas frecuentes</summary>
+      <div class="faq__content">
+        <details class="faq__item">
+          <summary>¿Cómo sé qué talla de pantalón debo comprar?</summary>
+          <p>Cada producto cuenta con una guía de tallas donde encontrarás las medidas correspondientes.</p>
+          <p>Te recomendamos revisar la guía antes de realizar tu compra y comparar las medidas con un pantalón que te quede bien.</p>
+          <p>Si tienes dudas sobre qué talla elegir, puedes comunicarte con nosotros por WhatsApp y te ayudaremos a encontrar la talla más adecuada.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Cuánto tarda en llegar mi pedido?</summary>
+          <p>El tiempo de entrega depende de la ciudad o municipio y de la empresa transportadora.</p>
+          <p>Antes de finalizar tu compra podrás consultar el tiempo estimado de entrega y el costo del envío.</p>
+          <p>Una vez despachado tu pedido, cuando el servicio esté disponible, recibirás la información necesaria para realizar el seguimiento.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Qué métodos de pago tienen disponibles?</summary>
+          <p>Dependiendo de la disponibilidad del servicio, podrás pagar mediante:</p>
+          <ul>
+            <li>Nequi.</li>
+            <li>Bre-B.</li>
+            <li>Plataformas de pago habilitadas por VANTTO.</li>
+            <li>Pago contraentrega, cuando esté disponible para tu ubicación.</li>
+          </ul>
+          <p>Los métodos disponibles aparecerán durante el proceso de compra.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Puedo cambiar la talla si el pantalón no me queda bien?</summary>
+          <p>Sí. Los cambios voluntarios por talla estarán sujetos a las condiciones establecidas en nuestra Política de Cambios y Devoluciones.</p>
+          <p>El producto debe encontrarse sin uso, limpio y conservar las etiquetas y condiciones requeridas.</p>
+          <p>Los cambios estarán sujetos a disponibilidad de la talla solicitada.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Qué hago si recibí un producto diferente al que compré?</summary>
+          <p>No utilices el producto y comunícate con nosotros lo antes posible mediante WhatsApp o correo electrónico.</p>
+          <p>Indícanos tu número de pedido y envíanos fotografías del producto recibido para que podamos verificar la situación y darte las instrucciones correspondientes.</p>
+          <p>Si se confirma un error de despacho atribuible a VANTTO, gestionaremos la solución correspondiente.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Puedo devolver un pantalón si simplemente cambié de opinión?</summary>
+          <p>En las compras realizadas a distancia puede existir el derecho de retracto cuando se cumplan las condiciones legales.</p>
+          <p>El plazo general establecido para ejercerlo es de cinco (5) días hábiles contados desde la entrega del producto.</p>
+          <p>También contamos con una política de cambios voluntarios que puede ofrecer un plazo diferente para cambios de talla o referencia.</p>
+          <p>Consulta nuestra Política de Cambios, Devoluciones y Garantías para conocer las condiciones completas.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Qué hago si mi pantalón presenta un defecto?</summary>
+          <p>Si consideras que el pantalón presenta un defecto de fabricación o calidad, comunícate con nosotros mediante nuestros canales de atención.</p>
+          <p>Indica tu número de pedido y describe el problema. Podemos solicitar fotografías o la devolución del producto para realizar la evaluación correspondiente.</p>
+          <p>Si se determina que existe un defecto cubierto por la garantía legal, VANTTO procederá conforme a la legislación colombiana.</p>
+        </details>
+        <div class="faq__contact">
+          <h3>Canales de atención</h3>
+          <p>WhatsApp: [NÚMERO]</p>
+          <p>Correo: [CORREO]</p>
+          <p>Horario de atención: [HORARIO]</p>
+        </div>
+      </div>
+    </details>
+  </section>
+
+  <footer class="site-footer" id="help">
+    <div class="footer-grid">
+      <div>
+        <a class="logo logo--footer" href="index.html#top" aria-label="VANTO, inicio">
+          <img class="logo__image" src="img/Logotipo-minimalista-VANTO-en-negro.webp" alt="VANTO">
+        </a>
+        <p>Pantalones de drill premium diseñados para ofrecer durabilidad, estilo y rendimiento diario.</p>
+      </div>
+      <div>
+        <h4>Comprar</h4>
+        <a href="index.html#drill-pants">Pantalones de drill</a>
+        <a href="index.html#cargo-pants">Pantalones cargo</a>
+      </div>
+      <div>
+        <h4>Ayuda</h4>
+        <a href="#help" data-help-topic="como-comprar">Cómo comprar</a>
+        <a href="#help" data-help-topic="guia-tallas">Guía de tallas</a>
+        <a href="#help" data-help-topic="medios-pago">Medios de pago</a>
+        <a href="#help" data-help-topic="envios">Envíos</a>
+        <a href="#help" data-help-topic="seguimiento">Seguimiento de pedidos</a>
+        <a href="#help" data-help-topic="contactanos">Contáctanos</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="page-info-dialog" id="help-dialog" aria-labelledby="help-dialog-title">
+    <div class="page-info-dialog__head">
+      <h2 id="help-dialog-title"></h2>
+      <button class="page-info-dialog__close" type="button" aria-label="Cerrar ventana">&times;</button>
+    </div>
+    <div class="page-info-dialog__content">
+      <section data-help-content="como-comprar" hidden>
+        <h3>Comprar en Vanto es muy fácil</h3>
+        <p>Queremos que disfrutes tu experiencia desde el primer momento. Por eso, hemos diseñado un proceso de compra sencillo para que puedas elegir tus prendas favoritas sin complicaciones.</p>
+        <h3>¿Cómo realizar tu pedido?</h3>
+        <ol>
+          <li><strong>Explora nuestra colección:</strong> descubre nuestros pantalones de drill y cargo y encuentra el estilo que más se adapte a ti.</li>
+          <li><strong>Elige tu producto:</strong> selecciona el modelo, color y talla que deseas. Si tienes dudas, puedes consultar nuestra guía de tallas para tomar la mejor decisión.</li>
+          <li><strong>Agrega al carrito:</strong> añade tus productos al carrito y verifica que las referencias, tallas y cantidades sean correctas.</li>
+          <li><strong>Completa tus datos:</strong> ingresa tu información de contacto y los datos de entrega para que podamos hacer llegar tu pedido.</li>
+          <li><strong>Realiza tu pago:</strong> selecciona uno de los medios de pago disponibles y sigue las indicaciones para completar tu compra.</li>
+          <li><strong>¡Listo!</strong> Una vez confirmado tu pedido, comenzaremos a gestionar su preparación para que puedas recibirlo en la dirección indicada.</li>
+        </ol>
+      </section>
+      <section data-help-content="guia-tallas" hidden>
+        <h3>Encuentra tu talla ideal en Vanto</h3>
+        <p>Queremos que elijas tu pantalón con confianza y disfrutes de un ajuste cómodo desde el primer momento. Por eso, en Vanto ponemos a tu disposición diferentes herramientas para ayudarte a encontrar la talla que mejor se adapte a tus medidas.</p>
+        <h3>Calcula tu talla automáticamente</h3>
+        <p>¿No sabes qué talla elegir? ¡Nosotros te ayudamos!</p>
+        <p>En algunos de nuestros pantalones encontrarás una herramienta diseñada para recomendarte tu talla de acuerdo con tus medidas.</p>
+        <p>Solo necesitas ingresar dos datos:</p>
+        <ul>
+          <li><strong>Medida de cintura (cm):</strong> introduce la medida de tu cintura siguiendo las indicaciones de la ilustración que aparece junto al formulario.</li>
+          <li><strong>Largo de pierna (cm):</strong> mide el largo del pantalón desde la cintura hasta la parte inferior de la bota.</li>
+        </ul>
+        <p>Después, haz clic en el botón Calcular mi talla y nuestro sistema analizará tus medidas para recomendarte la talla más adecuada.</p>
+        <p>¡Así de fácil! Sin complicaciones y sin tener que adivinar qué talla elegir.</p>
+        <h3>Consulta nuestras tablas de medidas</h3>
+        <p>También encontrarás tablas de tallas en las páginas de nuestros productos, donde podrás consultar las medidas correspondientes a cada referencia.</p>
+        <p>Te recomendamos revisar la tabla específica del pantalón que deseas comprar, ya que las medidas y los criterios de ajuste pueden variar entre nuestros modelos clásicos y cargo.</p>
+        <h3>Algunos consejos antes de elegir tu talla</h3>
+        <ul>
+          <li>Utiliza una cinta métrica para obtener medidas más precisas.</li>
+          <li>Toma tus medidas siguiendo las indicaciones y las ilustraciones de cada producto.</li>
+          <li>Consulta siempre la guía correspondiente al modelo que deseas comprar.</li>
+          <li>Si tienes dudas o necesitas ayuda para elegir tu talla, puedes comunicarte con nosotros. Estaremos encantados de orientarte.</li>
+        </ul>
+        <p>En Vanto queremos que encuentres el ajuste perfecto para ti. Elige con confianza y disfruta de tu próximo pantalón favorito.</p>
+      </section>
+      <section data-help-content="medios-pago" hidden>
+        <h3>Paga de forma fácil y segura</h3>
+        <p>En Vanto queremos que tu experiencia de compra sea sencilla de principio a fin. Por eso, ponemos a tu disposición diferentes alternativas para que puedas realizar el pago de tus productos de manera cómoda.</p>
+        <p>Al momento de finalizar tu compra, encontrarás los medios de pago disponibles. Selecciona la alternativa que prefieras y sigue las instrucciones que aparecerán durante el proceso.</p>
+        <h3>¿Tienes dudas sobre cómo realizar tu pago?</h3>
+        <p>No te preocupes. Puedes comunicarte con nuestro equipo de atención y con gusto te orientaremos para que completes tu compra sin inconvenientes.</p>
+      </section>
+      <section data-help-content="envios" hidden>
+        <h3>Llevamos Vanto hasta tu puerta</h3>
+        <p>Queremos que disfrutes de tus prendas favoritas estés donde estés. Por eso, trabajamos para hacer llegar tus pedidos a diferentes ciudades y municipios de Colombia.</p>
+        <h3>Cobertura de envíos</h3>
+        <p>Contamos con cobertura en diferentes destinos del territorio colombiano. Durante el proceso de compra podrás seleccionar tu departamento y municipio entre las opciones disponibles.</p>
+        <p>¿Tu municipio no aparece en la lista? ¡No te preocupes! Comunícate con nosotros y buscaremos una alternativa para hacer llegar tu pedido hasta ti.</p>
+        <h3>Tiempos de entrega</h3>
+        <p>El tiempo de entrega puede variar dependiendo de la ciudad o municipio de destino, la disponibilidad de la transportadora y las condiciones logísticas.</p>
+        <h3>Costo del envío</h3>
+        <p>El valor del envío se informará durante el proceso de compra, de acuerdo con el destino y las condiciones del servicio.</p>
+        <p><strong>Ten presente:</strong> una vez despachado tu pedido, te compartiremos la información correspondiente para que puedas estar pendiente de su llegada.</p>
+      </section>
+      <section data-help-content="seguimiento" hidden>
+        <h3>¡Tu pedido está en camino!</h3>
+        <p>Sabemos que después de realizar una compra lo que más deseas es recibir tus prendas. Por eso, queremos que puedas estar informado sobre el estado de tu pedido.</p>
+        <p>Una vez que tu compra sea confirmada y posteriormente despachada, podrás solicitar información sobre su estado a través de nuestros canales de atención.</p>
+        <h3>¿Quieres consultar tu pedido?</h3>
+        <p>Comunícate con nosotros. Nuestro equipo te ayudará a conocer el estado de tu compra y te brindará la información disponible sobre su entrega.</p>
+        <p>¡En Vanto queremos que disfrutes la experiencia desde que eliges tu prenda hasta que llega a tus manos!</p>
+      </section>
+      <section data-help-content="contactanos" hidden>
+        <h3>Estamos aquí para ayudarte</h3>
+        <p>En Vanto creemos que una buena experiencia de compra también significa contar con alguien que pueda orientarte cuando lo necesites.</p>
+        <p>Si tienes preguntas sobre nuestros productos, tallas, pedidos, envíos o cualquier otro aspecto de tu compra, estaremos encantados de escucharte.</p>
+        <h3>¿En qué podemos ayudarte?</h3>
+        <p>Puedes comunicarte con nosotros a través de los siguientes canales:</p>
+        <ul>
+          <li><strong>WhatsApp:</strong> [Número de contacto]</li>
+          <li><strong>Correo electrónico:</strong> <a href="mailto:informacionvanto@gmail.com">informacionvanto@gmail.com</a></li>
+          <li><strong>Redes sociales:</strong> [Enlaces a redes sociales]</li>
+        </ul>
+        <p>Nuestro objetivo es brindarte una atención cercana, clara y oportuna.</p>
+        <p>¡Gracias por confiar en Vanto!</p>
+      </section>
+    </div>
+  </dialog>
+
+  <div class="overlay" id="overlay" hidden></div>
+
+  <div class="search-panel" id="search-panel" hidden>
+    <div class="search-panel__bar">
+      <input type="search" id="search-input" placeholder="Buscar pantalones de drill, cargo, colores..." autocomplete="off">
+      <button class="icon-btn" id="search-close" aria-label="Cerrar búsqueda">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="search-results" id="search-results"></div>
+  </div>
+
+  <aside class="drawer" id="cart-drawer" aria-hidden="true" aria-labelledby="cart-title">
+    <div class="drawer__head">
+      <h3 id="cart-title">Tu carrito</h3>
+      <button class="icon-btn" id="cart-close" aria-label="Cerrar carrito">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="drawer__body" id="cart-items"></div>
+    <div class="drawer__foot">
+      <div class="cart-total">
+        <span>Subtotal</span>
+        <strong id="cart-total">$80.000 COP</strong>
+      </div>
+      <button class="btn btn--dark btn--full" id="checkout-btn">Continuar...</button>
+    </div>
+  </aside>
+
+  <section class="checkout-screen" id="checkout-screen" hidden aria-labelledby="checkout-title">
+    <div class="checkout-screen__card">
+      <div class="checkout-screen__head">
+        <button class="checkout-back" id="checkout-back" type="button">&larr; Volver al carrito</button>
+        <button class="icon-btn" id="checkout-close" type="button" aria-label="Cerrar compra">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="checkout-screen__content">
+        <p class="eyebrow eyebrow--dark">Datos de entrega</p>
+        <h2 id="checkout-title">Continuar con tu compra</h2>
+        <form id="checkout-form">
+          <div class="checkout-fields">
+            <label>Nombre<input name="nombre" type="text" autocomplete="given-name" required></label>
+            <label>Apellido<input name="apellido" type="text" autocomplete="family-name" required></label>
+            <label>Teléfono de contacto<input name="telefono" type="tel" autocomplete="tel" required></label>
+            <label>Dirección<input name="direccion" type="text" autocomplete="street-address" required></label>
+            <label>Barrio<input name="barrio" type="text" required></label>
+            <label>Departamento
+              <select name="departamento" id="departamento" required>
+                <option value="Bogotá D. C." selected>Bogotá D. C.</option>
+                <option value="Amazonas">Amazonas</option>
+                <option value="Antioquia">Antioquia</option>
+                <option value="Arauca">Arauca</option>
+                <option value="Atlántico">Atlántico</option>
+                <option value="Bolívar">Bolívar</option>
+                <option value="Boyacá">Boyacá</option>
+                <option value="Caldas">Caldas</option>
+                <option value="Caquetá">Caquetá</option>
+                <option value="Casanare">Casanare</option>
+                <option value="Cauca">Cauca</option>
+                <option value="Cesar">Cesar</option>
+                <option value="Chocó">Chocó</option>
+                <option value="Córdoba">Córdoba</option>
+                <option value="Cundinamarca">Cundinamarca</option>
+                <option value="Guainía">Guainía</option>
+                <option value="Guaviare">Guaviare</option>
+                <option value="Huila">Huila</option>
+                <option value="La Guajira">La Guajira</option>
+                <option value="Magdalena">Magdalena</option>
+                <option value="Meta">Meta</option>
+                <option value="Nariño">Nariño</option>
+                <option value="Norte de Santander">Norte de Santander</option>
+                <option value="Putumayo">Putumayo</option>
+                <option value="Quindío">Quindío</option>
+                <option value="Risaralda">Risaralda</option>
+                <option value="San Andrés y Providencia">San Andrés y Providencia</option>
+                <option value="Santander">Santander</option>
+                <option value="Sucre">Sucre</option>
+                <option value="Tolima">Tolima</option>
+                <option value="Valle del Cauca">Valle del Cauca</option>
+                <option value="Vaupés">Vaupés</option>
+                <option value="Vichada">Vichada</option>
+              </select>
+            </label>
+            <label id="municipio-field">Municipio
+              <select name="municipio" id="municipio">
+                <option value="Bogotá" selected>Bogotá</option>
+              </select>
+            </label>
+            <p class="municipality-note">Si tu municipio no aparece en el listado, puedes comunicarte con nosotros para consultar la disponibilidad del servicio.</p>
+            <label class="checkout-fields__wide">Información complementaria <span>(ej: apto, torre ...)</span><input name="informacion" type="text" autocomplete="address-line2"></label>
+          </div>
+          <div class="checkout-summary" aria-label="Resumen del pedido">
+            <div><span>Subtotal</span><strong id="checkout-subtotal">$0 COP</strong></div>
+            <div><span>Valor del envío</span><strong id="checkout-shipping">$0 COP</strong></div>
+            <div class="checkout-summary__total"><span>Total del pedido</span><strong id="checkout-total">$0 COP</strong></div>
+          </div>
+          <fieldset class="payment-methods">
+            <legend>METODO DE PAGO</legend>
+            <label class="payment-option"><input type="radio" name="metodo-pago" value="contraentrega" checked> <span>Pago contraentrega</span></label>
+            <label class="payment-option"><input type="radio" name="metodo-pago" value="linea"> <span>Pago en línea</span></label>
+          </fieldset>
+          <fieldset class="online-payment" id="online-payment" hidden>
+            <div class="online-payment__heading">
+              <svg viewBox="0 0 48 48" aria-hidden="true">
+                <rect x="4" y="9" width="40" height="30" rx="6"/>
+                <path d="M4 18h40M11 31h12"/>
+              </svg>
+              <div>
+                <h3>Elige tu medio de pago en línea</h3>
+                <p>Selecciona el método con el que deseas pagar</p>
+              </div>
+            </div>
+            <div class="online-payment__options">
+              <label class="online-payment-card online-payment-card--nequi">
+                <input type="radio" name="pago-linea" value="Nequi">
+                <span class="online-payment-card__check" aria-hidden="true"></span>
+                <span class="nequi-logo" aria-label="Nequi">Nequi</span>
+                <span>Paga desde Nequi</span>
+              </label>
+              <label class="online-payment-card online-payment-card--breb">
+                <input type="radio" name="pago-linea" value="Bre-B">
+                <span class="online-payment-card__check" aria-hidden="true"></span>
+                <span class="breb-logo" aria-label="Bre-B"><b>Bre</b><i>-</i><em>B</em></span>
+                <span>Paga escaneando el QR</span>
+              </label>
+            </div>
+            <div class="nequi-payment" id="nequi-payment" hidden>
+              <div class="nequi-payment__brand">
+                <span class="nequi-payment__dot"></span>
+                <span class="nequi-payment__logo">Nequi</span>
+                <span>Paga desde Nequi</span>
+              </div>
+              <div class="nequi-payment__details">
+                <span>Número Nequi de Vanto</span>
+                <div class="nequi-payment__number-row">
+                  <strong id="nequi-number">310 257 2167</strong>
+                  <button type="button" id="nequi-copy" class="nequi-payment__copy" aria-label="Copiar número Nequi">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="11" height="11" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+                    <span>Copiar</span>
+                  </button>
+                </div>
+                <div class="nequi-payment__total">Total a pagar: <strong id="nequi-total">$0 COP</strong></div>
+              </div>
+              <div class="nequi-payment__phone" aria-hidden="true">
+                <div class="nequi-payment__phone-screen"><b>Nequi</b></div>
+              </div>
+            </div>
+            <div class="breb-payment" id="breb-payment" hidden>
+              <div class="breb-payment__brand">
+                <span class="breb-payment__dot"></span>
+                <span class="breb-payment__logo"><b>Bre</b><i>-</i><em>B</em></span>
+                <span>Paga escaneando el QR</span>
+              </div>
+              <div class="breb-payment__qr">
+                <img src="img/breb-qr.webp" alt="Código QR de Bre-B">
+                <a class="breb-payment__download" href="img/breb-qr.webp" download="QR-Bre-B-Vanto.webp">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 15v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></svg>
+                  Descargar QR
+                </a>
+              </div>
+              <div class="breb-payment__details">
+                <h4>Escanea el código para pagar desde tu banco</h4>
+                <div class="breb-payment__alias-row">
+                  <strong>@BBMSL20901</strong>
+                  <button type="button" id="breb-copy" class="breb-payment__copy" aria-label="Copiar alias Bre-B">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="11" height="11" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+                    <span>Copiar</span>
+                  </button>
+                </div>
+                <div class="breb-payment__total">Total a pagar: <strong id="breb-total">$0 COP</strong></div>
+              </div>
+              <div class="breb-payment__phone" aria-hidden="true">
+                <div class="breb-payment__phone-qr"></div>
+              </div>
+            </div>
+          </fieldset>
+          <button class="btn btn--dark btn--full" type="submit">Confirmar pedido</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <a class="whatsapp-float" href="https://wa.me/573224381149" target="_blank" rel="noopener noreferrer" aria-label="Chatear con Vanto por WhatsApp" aria-describedby="whatsapp-tooltip">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.198-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.496.099-.198.05-.372-.025-.521-.075-.149-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.247-.694.247-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.999-3.648-.235-.374a9.86 9.86 0 0 1-1.511-5.26c.002-5.45 4.437-9.884 9.888-9.884 2.64.001 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.892 6.992c-.003 5.45-4.437 9.884-9.884 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.334.157 11.89c0 2.096.547 4.142 1.588 5.946L.058 24l6.304-1.654a11.88 11.88 0 0 0 5.684 1.447h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 0 0-3.48-8.412"/>
+    </svg>
+    <span class="whatsapp-float__tooltip" id="whatsapp-tooltip" role="tooltip">¿Necesitas ayuda? Escríbenos</span>
+  </a>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

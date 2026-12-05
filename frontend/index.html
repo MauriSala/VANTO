@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VANTO. Pantalones de drill y pantalones cargo premium, diseñados para ofrecer durabilidad, estilo y rendimiento diario.">
+  <title>VANTO | Hechos para hombres.</title>
+  <link rel="icon" type="image/webp" href="img/Logotipo-minimalista-VANTO-en-negro.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=20261117">
+</head>
+<body>
+   <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="logo" href="#top" aria-label="Página de inicio de VANTO">
+        <img class="logo__image" src="img/Logotipo-minimalista-VANTO-en-negro.webp" alt="VANTO">
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Principal">
+        <a class="nav__link is-active" href="#top">Inicio</a>
+        <a class="nav__link" href="#drill-pants">Pantalones de drill</a>
+        <a class="nav__link" href="#cargo-pants">Pantalones cargo</a>
+        <a class="nav__link" href="#about">Sobre nosotros</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="search-open" aria-label="Buscar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" id="cart-open" aria-label="Abrir carrito">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h15l-1.6 9.2a2 2 0 0 1-2 1.6H9.2a2 2 0 0 1-2-1.5L5.2 4H2"/><circle cx="9" cy="20.5" r="1.4"/><circle cx="18" cy="20.5" r="1.4"/></svg>
+          <span class="cart-badge" id="cart-count" hidden>0</span>
+        </button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__media" aria-hidden="true"></div>
+      <div class="hero__shade"></div>
+      <div class="hero__content">
+        <p class="eyebrow">Diseñados para la comodidad. Hechos para durar.</p>
+        <h1>Fuertes<br>diseños.<br>Hechos para hombres.</h1>
+        <p class="hero__lead">Pantalones de drill y pantalones cargo de drill premium, diseñados para ofrecer durabilidad, estilo y rendimiento diario.</p>
+        <div class="hero__actions">
+          <a class="btn btn--light" href="#drill-pants">Comprar pantalones de drill</a>
+          <a class="btn btn--ghost" href="#cargo-pants">Comprar pantalones cargo</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog" id="drill-pants">
+      <div class="catalog__intro">
+        <p class="eyebrow eyebrow--dark">Básicos premium</p>
+        <h2>Pantalones de drill</h2>
+        <p>Clásicos. Resistentes. Versátiles. Tus pantalones de diario, hechos para seguir tu ritmo de vida.</p>
+        <a class="btn btn--dark" href="#drill-grid">Comprar ahora</a>
+      </div>
+      <div class="product-grid" id="drill-grid" data-category="drill"></div>
+    </section>
+
+    <section class="catalog catalog--warm" id="cargo-pants">
+      <div class="catalog__intro">
+        <p class="eyebrow eyebrow--dark">Hechos para más</p>
+        <h2>Pantalones cargo de drill</h2>
+        <p>Almacenamiento funcional. Diseño resistente. Para quienes hacen más. Llega más lejos.</p>
+        <a class="btn btn--dark" href="#cargo-grid">Comprar ahora</a>
+      </div>
+      <div class="product-grid" id="cargo-grid" data-category="cargo"></div>
+    </section>
+
+    <section class="features">
+      <article class="feature">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l14 5v11c0 9.2-6.2 17.4-14 20-7.8-2.6-14-10.8-14-20V11z"/><path d="M17 24l5 5 10-11"/></svg>
+        <h3>Resistentes y duraderos</h3>
+        <p>Tejido de drill premium diseñado para durar.</p>
+      </article>
+      <article class="feature">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 28c6-12 10-18 14-18s8 6 14 18"/><path d="M16 32c3-4 5.5-6 8-6s5 2 8 6"/><path d="M24 8v4"/></svg>
+        <h3>Comodidad todo el día</h3>
+        <p>Transpirables, suaves y flexibles para moverte a diario.</p>
+      </article>
+      <article class="feature">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="14" width="28" height="22" rx="2"/><path d="M16 14v-2a8 8 0 0 1 16 0v2"/><path d="M24 22v8"/><path d="M20 26h8"/></svg>
+        <h3>Diseño funcional</h3>
+        <p>Bolsillos y cortes inteligentes que funcionan de verdad.</p>
+      </article>
+      <article class="feature">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="14"/><path d="M24 16v8l5 3"/><path d="M18 8h12"/></svg>
+        <h3>Calidad garantizada</h3>
+        <p>Altos estándares. Mejor rendimiento.</p>
+      </article>
+    </section>
+    <section class="about" id="about">
+      <div class="about__inner">
+        <p class="eyebrow eyebrow--dark">Sobre nosotros</p>
+        <h2>Hechos para hombres en movimiento.</h2>
+        <p>
+          Vanto crea y comercializa pantalones de drill y cargo premium para hombres que buscan comodidad sin renunciar a la estructura. Cada prenda está diseñada con una silueta limpia, detalles funcionales y acabados pensados para acompañarte durante todo el día.
+        </p>
+        <p>
+          Creemos que un buen pantalón debe adaptarse a tu ritmo, ofrecer libertad de movimiento y mantener un estilo que destaque por su sencillez y versatilidad. Por eso, nuestra propuesta combina diseños modernos con la practicidad que necesitas para afrontar diferentes momentos de tu rutina.
+        </p>
+        <p>
+          Desde un estilo clásico hasta una apariencia más urbana y casual, en Vanto buscamos ofrecer prendas fáciles de combinar, cómodas de llevar y capaces de complementar tu personalidad sin esfuerzo.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <section class="faq" id="faq">
+    <details class="faq__toggle">
+      <summary>Preguntas frecuentes</summary>
+      <div class="faq__content">
+        <details class="faq__item">
+          <summary>¿Cómo sé qué talla de pantalón debo comprar?</summary>
+          <p>Cada producto cuenta con una guía de tallas donde encontrarás las medidas correspondientes.</p>
+          <p>Te recomendamos revisar la guía antes de realizar tu compra y comparar las medidas con un pantalón que te quede bien.</p>
+          <p>Si tienes dudas sobre qué talla elegir, puedes comunicarte con nosotros por WhatsApp y te ayudaremos a encontrar la talla más adecuada.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Cuánto tarda en llegar mi pedido?</summary>
+          <p>El tiempo de entrega depende de la ciudad o municipio y de la empresa transportadora.</p>
+          <p>Antes de finalizar tu compra podrás consultar el tiempo estimado de entrega y el costo del envío.</p>
+          <p>Una vez despachado tu pedido, cuando el servicio esté disponible, recibirás la información necesaria para realizar el seguimiento.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Qué métodos de pago tienen disponibles?</summary>
+          <p>Dependiendo de la disponibilidad, podrás pagar mediante:</p>
+          <ul>
+            <li>Nequi.</li>
+            <li>Bre-B, cuando esté habilitado.</li>
+            <li>Pago contraentrega, cuando esté disponible para tu ubicación.</li>
+          </ul>
+          <p>Los métodos efectivamente disponibles aparecerán durante el proceso de compra. En los pagos por transferencia, el pedido se confirmará una vez VANTO verifique el ingreso del dinero.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Puedo cambiar la talla si el pantalón no me queda bien?</summary>
+          <p>Sí. Los cambios voluntarios por talla estarán sujetos a las condiciones establecidas en nuestra Política de Cambios y Devoluciones.</p>
+          <p>El producto debe encontrarse sin uso, limpio y conservar las etiquetas y condiciones requeridas.</p>
+          <p>Los cambios estarán sujetos a disponibilidad de la talla solicitada.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Qué hago si recibí un producto diferente al que compré?</summary>
+          <p>No utilices el producto y comunícate con nosotros lo antes posible mediante WhatsApp o correo electrónico.</p>
+          <p>Indícanos tu número de pedido y envíanos fotografías del producto recibido para que podamos verificar la situación y darte las instrucciones correspondientes.</p>
+          <p>Si se confirma un error de despacho atribuible a VANTO, gestionaremos la solución correspondiente.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Puedo devolver un pantalón si simplemente cambié de opinión?</summary>
+          <p>En las compras realizadas a distancia puede existir el derecho de retracto cuando se cumplan las condiciones legales.</p>
+          <p>El plazo general para ejercerlo es de cinco (5) días hábiles contados desde la entrega del producto, siempre que no se configure alguna de las excepciones legales.</p>
+          <p>También contamos con una política de cambios voluntarios que puede ofrecer un plazo diferente para cambios de talla o referencia.</p>
+          <p>Consulta nuestra Política de Cambios, Devoluciones y Garantías para conocer las condiciones completas.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Qué hago si mi pantalón presenta un defecto?</summary>
+          <p>Si consideras que el pantalón presenta un defecto de fabricación o calidad, comunícate con nosotros mediante nuestros canales de atención.</p>
+          <p>Indica tu número de pedido y describe el problema. Podemos solicitar fotografías o la devolución del producto para realizar la evaluación correspondiente.</p>
+          <p>Si se determina que existe un defecto cubierto por la garantía legal, VANTO procederá conforme a la legislación colombiana.</p>
+        </details>
+        <div class="faq__contact">
+          <h3>Canales de atención</h3>
+          <p>WhatsApp: 3224381149</p>
+          <p>Correo: informacionvanto@gmail.com</p>
+          <p>Horario de atención: Lunes a sábado, de 9:00 a. m. a 5:00 p. m.</p>
+        </div>
+      </div>
+    </details>
+  </section>
+
+  <footer class="site-footer" id="help">
+    <div class="footer-grid">
+      <div>
+        <a class="logo logo--footer" href="#top" aria-label="VANTO, inicio">
+          <img class="logo__image" src="img/Logotipo-minimalista-VANTO-en-negro.webp" alt="VANTO">
+        </a>
+        <p>Pantalones de drill premium diseñados para ofrecer durabilidad, estilo y rendimiento diario.</p>
+      </div>
+      <div>
+        <h4>Comprar</h4>
+        <a href="#drill-pants">Pantalones de drill</a>
+        <a href="#cargo-pants">Pantalones cargo</a>
+      </div>
+      <div>
+        <h4>Ayuda</h4>
+        <a href="#help" data-help-topic="como-comprar">Cómo comprar</a>
+        <a href="#help" data-help-topic="guia-tallas">Guía de tallas</a>
+        <a href="#help" data-help-topic="medios-pago">Medios de pago</a>
+        <a href="#help" data-help-topic="envios">Envíos</a>
+        <a href="#help" data-help-topic="seguimiento">Seguimiento de pedidos</a>
+        <a href="#help" data-help-topic="contactanos">Contáctanos</a>
+      </div>
+      <div>
+        <h4>Links de interés</h4>
+        <a href="#help" data-help-topic="politica-datos">Política de Tratamiento de Datos</a>
+        <a href="#help" data-help-topic="terminos-condiciones">Términos y Condiciones</a>
+        <a href="#help" data-help-topic="cambios-devoluciones">Política de Cambios y Devoluciones</a>
+        <a href="#help" data-help-topic="politica-envios">Política de Envíos</a>
+        <a href="#faq">Preguntas Frecuentes (FAQ)</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="page-info-dialog" id="help-dialog" aria-labelledby="help-dialog-title">
+    <div class="page-info-dialog__head">
+      <h2 id="help-dialog-title"></h2>
+      <button class="page-info-dialog__close" type="button" aria-label="Cerrar ventana">&times;</button>
+    </div>
+    <div class="page-info-dialog__content">
+      <section data-help-content="politica-datos" hidden>
+        <h3>Política de Tratamiento de Datos Personales</h3>
+        <h3>1. Identificación del Responsable del Tratamiento</h3>
+        <p>VANTO es el nombre comercial de un emprendimiento personal desarrollado por una persona natural. La persona natural titular y responsable de la actividad actúa como Responsable del Tratamiento de los datos personales de sus clientes, usuarios y compradores, en los términos de la Ley 1581 de 2012. La identificación legal completa del responsable deberá incorporarse en la versión destinada a operar comercialmente.</p>
+        <p>Ciudad: Bogotá D. C., Colombia</p>
+        <p>Dirección electrónica para asuntos de protección de datos: informacionvanto@gmail.com</p>
+        <p>Correo electrónico: informacionvanto@gmail.com</p>
+        <p>Teléfono / WhatsApp: 3224381149</p>
+        <p>Para efectos de esta política, se entenderá como Titular la persona natural a quien corresponden los datos personales objeto de tratamiento.</p>
+        <p>Esta política se adopta de conformidad con la Ley 1581 de 2012 y las normas que la reglamenten, modifiquen o sustituyan.</p>
+        <h3>2. Objeto</h3>
+        <p>La presente Política de Tratamiento de Datos Personales tiene como finalidad informar a los Titulares sobre la forma en que VANTO recolecta, almacena, utiliza, consulta, actualiza, comparte, protege y, cuando corresponda, elimina sus datos personales.</p>
+        <p>VANTO reconoce el derecho constitucional de los Titulares a conocer, actualizar, rectificar y solicitar la supresión de sus datos personales, así como a revocar la autorización para su tratamiento cuando sea procedente.</p>
+        <h3>3. Datos personales que podemos recolectar</h3>
+        <p>Dependiendo de la interacción del usuario con VANTO, podremos recolectar los siguientes datos:</p>
+        <h3>Datos de identificación</h3>
+        <ul>
+          <li>Nombre y apellidos.</li>
+          <li>Tipo y número de documento, (cuando sea necesario).</li>
+          <li>Información necesaria para verificar una compra o gestionar una solicitud.</li>
+        </ul>
+        <h3>Datos de contacto</h3>
+        <ul>
+          <li>Número de teléfono.</li>
+          <li>Número de WhatsApp.</li>
+        </ul>
+        <h3>Datos necesarios para la entrega</h3>
+        <ul>
+          <li>Dirección de entrega.</li>
+          <li>Ciudad o municipio.</li>
+          <li>Barrio.</li>
+          <li>Información adicional necesaria para facilitar la entrega del pedido.</li>
+        </ul>
+        <h3>Información relacionada con las compras</h3>
+        <ul>
+          <li>Productos adquiridos.</li>
+          <li>Tallas y referencias seleccionadas.</li>
+          <li>Información relacionada con cambios, garantías, devoluciones o solicitudes de servicio.</li>
+        </ul>
+        <h3>Información relacionada con pagos</h3>
+        <p>Cuando el pago sea realizado mediante una plataforma o proveedor externo, VANTO podrá recibir información relacionada con el estado o resultado de la transacción.</p>
+        <p>VANTO <strong>no solicitará ni almacenará directamente las claves, contraseñas, códigos de seguridad o datos completos de tarjetas bancarias</strong> cuando estos sean gestionados directamente por el proveedor de pagos correspondiente.</p>
+        <h3>4. Finalidades del tratamiento de los datos</h3>
+        <p>Los datos personales serán tratados para las siguientes finalidades:</p>
+        <ol>
+          <li>Procesar y gestionar las compras realizadas en la tienda.</li>
+          <li>Confirmar los pedidos.</li>
+          <li>Contactar al cliente respecto de su pedido.</li>
+          <li>Coordinar la entrega de los productos.</li>
+          <li>Gestionar pagos y verificar el estado de las transacciones.</li>
+          <li>Gestionar cambios, devoluciones, garantías, solicitudes, peticiones, quejas y reclamos.</li>
+          <li>Prestar servicio y atención al cliente.</li>
+          <li>Prevenir fraudes, usos indebidos de la plataforma y operaciones no autorizadas.</li>
+          <li>Mejorar la experiencia de navegación y compra.</li>
+          <li>Realizar análisis estadísticos y comerciales relacionados con el funcionamiento de VANTO.</li>
+          <li>Mejorar nuestros productos, servicios y procesos de atención.</li>
+          <li>Enviar información relacionada con pedidos, compras, cambios, devoluciones o servicios solicitados.</li>
+          <li>Enviar comunicaciones comerciales, promociones, descuentos, novedades y campañas publicitarias <strong>cuando el Titular haya autorizado este tipo de comunicaciones</strong>.</li>
+          <li>Cumplir las obligaciones legales y contractuales aplicables.</li>
+          <li>Atender requerimientos de autoridades competentes cuando exista una obligación legal o judicial.</li>
+          <li>Ejercer o defender los derechos de VANTO en procesos administrativos o judiciales cuando corresponda.</li>
+        </ol>
+        <p>VANTO tratará los datos personales únicamente para las finalidades informadas al Titular o para aquellas que se encuentren autorizadas por la ley.</p>
+        <h3>5. Autorización del Titular</h3>
+        <p>El tratamiento de los datos personales estará sujeto a la autorización previa, expresa e informada del Titular, salvo aquellos casos en los que la legislación permita realizar el tratamiento sin dicha autorización.</p>
+        <p>La autorización podrá obtenerse mediante mecanismos físicos o electrónicos que permitan demostrar posteriormente que el Titular otorgó su consentimiento.</p>
+        <p>VANTO conservará la evidencia de las autorizaciones obtenidas de conformidad con la legislación aplicable.</p>
+        <p>La aceptación de esta Política de Tratamiento de Datos Personales no sustituye necesariamente la autorización específica que pueda requerirse para determinadas finalidades.</p>
+        <h3>6. Comunicaciones comerciales</h3>
+        <p>Cuando el usuario autorice expresamente el envío de comunicaciones comerciales, VANTO podrá utilizar sus datos de contacto para enviar información relacionada con:</p>
+        <ul>
+          <li>Nuevos productos.</li>
+          <li>Promociones.</li>
+          <li>Descuentos.</li>
+          <li>Lanzamientos.</li>
+          <li>Campañas comerciales.</li>
+          <li>Contenido relacionado con los productos ofrecidos por VANTO.</li>
+        </ul>
+        <p>El Titular podrá solicitar en cualquier momento que se suspenda el envío de comunicaciones comerciales, sin que esto afecte el tratamiento de los datos que sea necesario para gestionar sus pedidos, compras, garantías, devoluciones u otras obligaciones legales o contractuales.</p>
+        <h3>7. Proveedores y terceros</h3>
+        <p>Para desarrollar adecuadamente su actividad comercial, VANTO podrá utilizar proveedores o terceros que presten servicios relacionados con:</p>
+        <ul>
+          <li>Procesamiento de pagos.</li>
+          <li>Entrega y transporte de productos.</li>
+          <li>Servicios tecnológicos.</li>
+          <li>Hosting y almacenamiento.</li>
+          <li>Servicios de correo electrónico.</li>
+          <li>Atención al cliente.</li>
+          <li>Herramientas de analítica.</li>
+          <li>Servicios de seguridad informática.</li>
+          <li>Herramientas de marketing, cuando hayan sido autorizadas.</li>
+        </ul>
+        <p>Cuando estos terceros tengan acceso a datos personales para prestar servicios por cuenta de VANTO, se adoptarán las medidas y acuerdos correspondientes para garantizar el tratamiento adecuado de la información conforme a la legislación aplicable.</p>
+        <p>Los datos personales no serán utilizados por VANTO para finalidades diferentes de aquellas informadas y autorizadas, salvo que exista una autorización adicional o una obligación legal que permita dicho tratamiento.</p>
+        <h3>8. Seguridad de la información</h3>
+        <p>VANTO implementará medidas técnicas, humanas y administrativas razonables destinadas a proteger los datos personales contra pérdida, adulteración, acceso no autorizado, uso fraudulento o tratamiento indebido.</p>
+        <p>El acceso a los datos personales estará limitado a las personas que necesiten conocerlos para desarrollar sus funciones o prestar los servicios correspondientes.</p>
+        <p>No obstante, el Titular reconoce que ningún sistema tecnológico puede garantizar una seguridad absoluta frente a todos los riesgos existentes.</p>
+        <h3>9. Derechos de los Titulares</h3>
+        <p>De acuerdo con la legislación colombiana, el Titular tiene derecho a:</p>
+        <ol>
+          <li>Conocer, actualizar y rectificar sus datos personales.</li>
+          <li>Solicitar prueba de la autorización otorgada para el tratamiento de sus datos, cuando esta sea necesaria.</li>
+          <li>Ser informado sobre el uso que se ha dado a sus datos personales.</li>
+          <li>Presentar consultas y reclamos relacionados con el tratamiento de sus datos.</li>
+          <li>Solicitar la supresión de sus datos cuando sea procedente.</li>
+          <li>Revocar la autorización otorgada para el tratamiento cuando sea procedente.</li>
+          <li>Acceder gratuitamente a sus datos personales que hayan sido objeto de tratamiento.</li>
+          <li>Presentar quejas ante la <strong>Superintendencia de Industria y Comercio (SIC)</strong> cuando considere que se han vulnerado sus derechos.</li>
+        </ol>
+        <p>Estos derechos se ejercerán de acuerdo con las condiciones, excepciones y procedimientos establecidos en la legislación colombiana.</p>
+        <h3>10. Procedimiento para consultas y reclamos</h3>
+        <p>El Titular podrá presentar consultas o reclamos relacionados con sus datos personales a través de:</p>
+        <p>Correo electrónico: informacionvanto@gmail.com</p>
+        <p>WhatsApp / teléfono: 3224381149</p>
+        <p>La solicitud deberá contener, como mínimo:</p>
+        <p>Nombre completo del Titular.</p>
+        <p>Documento de identificación, cuando sea necesario para verificar su identidad.</p>
+        <p>Descripción de la solicitud.</p>
+        <p>Datos de contacto para recibir respuesta.</p>
+        <p>Documentos que considere necesarios para sustentar su solicitud.</p>
+        <p>Las consultas y reclamos serán atendidos dentro de los términos establecidos por la legislación colombiana.</p>
+        <p>Las consultas serán atendidas en un máximo de diez (10) días hábiles desde su recepción. Cuando no sea posible responder dentro de ese término, se informarán los motivos y la nueva fecha de respuesta, que no podrá superar los cinco (5) días hábiles siguientes al vencimiento del término inicial. Los reclamos se atenderán en un máximo de quince (15) días hábiles desde el día siguiente a su recepción. Cuando no sea posible resolverlos dentro de ese término, se informarán los motivos y la nueva fecha, que no podrá superar los ocho (8) días hábiles siguientes al vencimiento del término inicial.</p>
+        <h3>11. Datos de niños, niñas y adolescentes</h3>
+        <p>VANTO no solicitará datos personales de niños, niñas o adolescentes.</p>
+        <h3>12. Cookies</h3>
+        <p>El sitio web de VANTO podrá utilizar cookies y tecnologías similares para mejorar la experiencia de navegación, recordar determinadas preferencias, mantener funcionalidades del sitio, obtener estadísticas y, cuando corresponda y exista autorización, realizar actividades de análisis o marketing.</p>
+        <p>El usuario podrá configurar las opciones de cookies disponibles en su navegador y, cuando corresponda, mediante las herramientas proporcionadas por el sitio web.</p>
+        <p>Las cookies que sean estrictamente necesarias para el funcionamiento del sitio podrán tener un tratamiento diferente de aquellas utilizadas para finalidades de análisis o publicidad.</p>
+        <h3>13. Conservación de los datos</h3>
+        <p>VANTO conservará los datos personales durante el tiempo que resulte necesario para cumplir las finalidades para las cuales fueron recolectados, atender obligaciones legales, contractuales, contables, fiscales, comerciales o administrativas, y ejercer o defender derechos cuando corresponda.</p>
+        <p>Cuando los datos ya no sean necesarios y no exista una obligación legal o contractual que justifique su conservación, se procederá a su eliminación, anonimización o al tratamiento que corresponda conforme a la legislación aplicable.</p>
+        <h3>14. Modificaciones a esta política</h3>
+        <p>VANTO podrá modificar esta Política de Tratamiento de Datos Personales cuando resulte necesario para adaptarla a cambios legales, regulatorios, tecnológicos o relacionados con sus operaciones.</p>
+        <p>Cuando se produzcan cambios sustanciales, estos serán comunicados a los Titulares mediante mecanismos razonables y apropiados antes de implementar las nuevas disposiciones, cuando así corresponda.</p>
+        <p>La versión vigente estará disponible permanentemente en el sitio web de VANTO.</p>
+        <p><strong>La presente Política de Tratamiento de Datos Personales entra en vigencia a partir del 01/12/2026 y permanecerá vigente mientras VANTO realice actividades de tratamiento de datos personales.</strong></p>
+        <p><strong>Versión: 1.0</strong></p>
+        <p><strong>Fecha de actualización: 1 de diciembre de 2026</strong></p>
+        <p><strong>Datos de contacto</strong></p>
+        <p><strong>Responsable: VANTO</strong></p>
+        <p><strong>Ciudad: Bogotá D. C., Colombia</strong></p>
+        <p><strong>Correo electrónico: informacionvanto@gmail.com</strong></p>
+        <p><strong>Teléfono / WhatsApp: 3224381149</strong></p>
+      </section>
+      <section data-help-content="terminos-condiciones" hidden>
+        <p>Bienvenido a VANTO. Estos Términos y Condiciones regulan el acceso, navegación y uso del sitio web de VANTO, así como las compras realizadas a través de sus canales digitales. VANTO es el nombre comercial de un emprendimiento personal desarrollado por una persona natural; no se presenta en este documento como una sociedad comercial constituida.</p>
+        <p>Al realizar una compra en VANTO, el usuario declara haber leído y aceptado estos Términos y Condiciones y las demás políticas disponibles en nuestro sitio web.</p>
+
+        <h3>1. Identificación de VANTO</h3>
+        <p>Nombre comercial: VANTO</p>
+        <p>Titular de la actividad: persona natural</p>
+        <p>Correo electrónico: informacionvanto@gmail.com</p>
+        <p>WhatsApp: 3224381149</p>
+
+        <h3>2. Productos</h3>
+        <p>VANTO comercializa principalmente pantalones tipo cargo y pantalones de dril.</p>
+        <p>Las características, materiales, colores, tallas, medidas y demás información de cada producto serán indicadas en su respectiva página de producto.</p>
+        <p>Las fotografías buscan representar los productos de la manera más fiel posible. Sin embargo, pueden existir pequeñas diferencias de color dependiendo del dispositivo utilizado para visualizar las imágenes.</p>
+        <p>La disponibilidad de los productos está sujeta al inventario existente al momento de realizar la compra.</p>
+
+        <h3>3. Precios</h3>
+        <p>Todos los precios publicados estarán expresados en pesos colombianos (COP).</p>
+        <p>El precio aplicable será el informado al consumidor al momento de realizar la compra.</p>
+        <p>Cuando corresponda, los costos de envío serán informados de manera separada antes de finalizar la transacción.</p>
+        <p>VANTO podrá realizar cambios en precios, promociones o disponibilidad, pero dichos cambios no afectarán las compras que ya hayan sido aceptadas y confirmadas.</p>
+
+        <h3>4. Proceso de compra</h3>
+        <p>Para realizar una compra, el usuario deberá:</p>
+        <ol>
+          <li>Seleccionar el producto.</li>
+          <li>Elegir la talla y demás características disponibles.</li>
+          <li>Agregar el producto al carrito.</li>
+          <li>Registrar los datos necesarios para realizar la compra y entrega.</li>
+          <li>Seleccionar el método de pago.</li>
+          <li>Revisar el resumen de la compra.</li>
+          <li>Confirmar la transacción.</li>
+        </ol>
+        <p>Antes de finalizar la compra, el usuario podrá verificar y corregir la información ingresada.</p>
+
+        <h3>5. Métodos de pago</h3>
+        <p>En esta versión de VANTO podrán estar disponibles los siguientes métodos de pago:</p>
+        <ul>
+          <li>Transferencia o pago manual mediante Nequi.</li>
+          <li>Transferencia mediante Bre-B, cuando esté habilitada para la operación.</li>
+          <li>Pago contraentrega, cuando esté disponible para la ubicación del comprador.</li>
+        </ul>
+        <p>Los métodos efectivamente habilitados se mostrarán durante el proceso de compra. Cuando el pago se realice mediante transferencia, el pedido podrá permanecer pendiente de confirmación hasta que VANTO verifique el ingreso del dinero.</p>
+        <p>Cuando el pago sea procesado por un tercero, el tratamiento de la información relacionada con la transacción estará sujeto también a las condiciones y políticas del respectivo proveedor.</p>
+
+        <h3>6. Confirmación y disponibilidad</h3>
+        <p>La realización de un pedido no implica que VANTO pueda desconocer los derechos del consumidor ni las obligaciones legales aplicables.</p>
+        <p>En caso de que un producto adquirido no se encuentre disponible, VANTO informará al consumidor y procederá conforme a la legislación colombiana.</p>
+
+        <h3>7. Entrega</h3>
+        <p>Los tiempos y costos de entrega serán informados durante el proceso de compra.</p>
+        <p>VANTO entregará el pedido dentro del plazo informado y aceptado por el consumidor antes de finalizar la compra. Si no se informa un plazo específico, se aplicará el término supletorio previsto en la legislación colombiana para el comercio electrónico, actualmente de hasta treinta (30) días calendario contados desde el día siguiente a la comunicación del pedido.</p>
+
+        <h3>8. Cambios, devoluciones, retracto y garantías</h3>
+        <p>Las compras realizadas a través de VANTO estarán sujetas a:</p>
+        <ul>
+          <li>Política de Cambios y Devoluciones.</li>
+          <li>Derecho de Retracto cuando sea legalmente aplicable.</li>
+          <li>Garantía legal.</li>
+          <li>Reversión del pago cuando se cumplan las condiciones legales.</li>
+        </ul>
+        <p>Estas condiciones se encuentran desarrolladas en las políticas correspondientes publicadas en nuestro sitio web.</p>
+
+        <h3>9. Derecho de retracto</h3>
+        <p>En las compras realizadas mediante métodos no tradicionales o a distancia, el consumidor podrá ejercer el derecho de retracto cuando sea aplicable conforme al artículo 47 de la Ley 1480 de 2011.</p>
+        <p>El plazo general para ejercerlo será de cinco (5) días hábiles contados a partir de la entrega del producto, siempre que no se configure alguna de las excepciones legales.</p>
+        <p>El producto deberá ser devuelto por los mismos medios y en las condiciones establecidas por la legislación aplicable.</p>
+
+        <h3>10. Garantía</h3>
+        <p>Los productos VANTO cuentan con la garantía legal correspondiente.</p>
+        <p>La garantía podrá ser solicitada cuando el producto presente defectos de calidad, idoneidad o seguridad que no sean atribuibles al uso indebido, desgaste normal o hechos imputables al consumidor.</p>
+        <p>El procedimiento se encuentra explicado en nuestra Política de Cambios y Devoluciones.</p>
+
+        <h3>11. Uso adecuado del sitio</h3>
+        <p>El usuario se compromete a utilizar el sitio web de manera lícita y responsable.</p>
+        <p>No está permitido:</p>
+        <ul>
+          <li>Utilizar información falsa para realizar compras.</li>
+          <li>Intentar acceder sin autorización a sistemas o cuentas.</li>
+          <li>Realizar actividades fraudulentas.</li>
+          <li>Interferir con el funcionamiento del sitio.</li>
+          <li>Utilizar herramientas automatizadas para afectar el servicio.</li>
+          <li>Realizar compras utilizando medios de pago no autorizados.</li>
+        </ul>
+        <p>VANTO podrá tomar las medidas correspondientes cuando detecte actividades fraudulentas o contrarias a la legislación.</p>
+
+        <h3>12. Propiedad intelectual</h3>
+        <p>Los textos, fotografías, diseños, logotipos, imágenes, videos, elementos gráficos, código y demás contenidos utilizados en el sitio web pertenecen a VANTO o a sus respectivos titulares.</p>
+        <p>No podrán ser copiados, modificados, distribuidos o utilizados comercialmente sin autorización previa cuando esta sea requerida.</p>
+
+        <h3>13. Datos personales</h3>
+        <p>El tratamiento de los datos personales se realizará de acuerdo con nuestra Política de Tratamiento de Datos Personales, disponible en este sitio web.</p>
+
+        <h3>14. Atención al cliente y PQR</h3>
+        <p>VANTO habilitará en el sitio web un mecanismo electrónico para radicar peticiones, quejas y reclamos, que permita conservar constancia de la fecha y hora de recepción, asignar un número de radicado y consultar el estado de la solicitud. Mientras se implementa este mecanismo en la versión de demostración, los canales de contacto indicados permiten comunicación directa, pero no sustituyen por sí solos el mecanismo de radicación y seguimiento exigible para una tienda en operación.</p>
+        <p>El consumidor podrá presentar peticiones, quejas, reclamos o solicitudes a través de:</p>
+        <p>Correo: informacionvanto@gmail.com</p>
+        <p>WhatsApp: 3224381149</p>
+        <p>VANTO recibirá las solicitudes por estos canales y las tramitará dentro de los términos establecidos por la legislación colombiana. El horario ordinario de atención es de lunes a sábado, de 9:00 a. m. a 5:00 p. m.; la recepción de mensajes fuera de ese horario no implica respuesta inmediata.</p>
+
+        <h3>15. Modificaciones</h3>
+        <p>VANTO podrá actualizar estos Términos y Condiciones cuando sea necesario.</p>
+        <p>Las condiciones aplicables a una compra serán las vigentes al momento en que se realice dicha compra.</p>
+
+        <h3>16. Legislación aplicable</h3>
+        <p>Estos Términos y Condiciones se regirán por las leyes de la República de Colombia, especialmente por las normas aplicables a la protección del consumidor, comercio electrónico y protección de datos personales.</p>
+        <p>Última actualización: 1 de diciembre de 2026</p>
+      </section>
+      <section data-help-content="cambios-devoluciones" hidden>
+        <h3>Política de Cambios, Devoluciones y Garantías</h3>
+        <h3>VANTO</h3>
+        <p>En VANTO queremos que recibas tus pantalones en las condiciones esperadas. Por eso hemos establecido el siguiente procedimiento para cambios, devoluciones, retractos y garantías.</p>
+
+        <h3>1. Cambios por talla o referencia</h3>
+        <p>Si recibiste tu pedido y deseas cambiar la talla o referencia, podrás solicitar el cambio dentro de los <strong>[15] días calendario</strong> siguientes a la recepción del pedido, siempre que se cumplan las condiciones establecidas en esta política.</p>
+        <p>El producto deberá:</p>
+        <ul>
+          <li>Estar sin usar.</li>
+          <li>Estar limpio.</li>
+          <li>No presentar manchas, olores, modificaciones o daños atribuibles al consumidor.</li>
+          <li>Conservar sus etiquetas y marquillas.</li>
+          <li>Conservar, cuando sea posible, su empaque original.</li>
+        </ul>
+        <p>Los cambios estarán sujetos a disponibilidad de la nueva talla o referencia solicitada.</p>
+        <p>Si la nueva referencia tiene un precio superior, el cliente deberá pagar la diferencia correspondiente.</p>
+        <p>Si tiene un precio inferior, VANTO reconocerá la diferencia mediante el mecanismo correspondiente.</p>
+        <h3>Costo del cambio</h3>
+        <p>Cuando el cambio se solicite únicamente por talla, color o preferencia del cliente y no exista un defecto del producto, <strong>[EL CLIENTE ASUMIRÁ EL COSTO DEL ENVÍO]</strong>.</p>
+        <p>Cuando el cambio sea consecuencia de un error atribuible a VANTO, como el envío de una talla o referencia diferente a la solicitada, VANTO asumirá los costos correspondientes.</p>
+
+        <h3>2. Derecho de retracto</h3>
+        <p>Cuando legalmente sea aplicable, el consumidor podrá ejercer el derecho de retracto dentro de los <strong>cinco (5) días hábiles</strong> siguientes a la entrega del producto.</p>
+        <p>El producto deberá ser devuelto en las mismas condiciones en que fue recibido.</p>
+        <p>El consumidor deberá devolver el producto por los medios correspondientes y asumir los costos de transporte asociados a la devolución, de acuerdo con el artículo 47 de la Ley 1480 de 2011.</p>
+        <p>Una vez ejercido válidamente el derecho de retracto, VANTO realizará la devolución del dinero dentro del término máximo establecido por la legislación.</p>
+        <p>El derecho de retracto tendrá las excepciones establecidas legalmente.</p>
+
+        <h3>3. Garantía por calidad</h3>
+        <p>Si el pantalón presenta un defecto de fabricación, calidad o funcionamiento que no sea consecuencia del uso indebido, el cliente podrá solicitar la efectividad de la garantía legal.</p>
+        <p>Para solicitar una garantía, el cliente deberá comunicarse con VANTO e indicar:</p>
+        <ul>
+          <li>Nombre del comprador.</li>
+          <li>Producto involucrado.</li>
+          <li>Descripción del problema.</li>
+          <li>Fotografías o videos cuando sean necesarios para evaluar inicialmente el caso.</li>
+        </ul>
+        <p>VANTO podrá solicitar la devolución del producto para realizar la evaluación correspondiente.</p>
+        <p>Si se determina que existe un defecto cubierto por la garantía, se procederá conforme a las alternativas y condiciones establecidas por la legislación aplicable.</p>
+
+        <h3>4. Productos enviados incorrectamente</h3>
+        <p>Si recibes una talla, referencia, color o producto diferente al solicitado, comunícate con VANTO antes de utilizarlo.</p>
+        <p>Después de verificar el caso, VANTO coordinará el procedimiento correspondiente y asumirá los costos que sean atribuibles al error de despacho.</p>
+
+        <h3>5. Producto recibido con daños</h3>
+        <p>Si el producto presenta daños visibles al momento de recibirlo, recomendamos informar a VANTO lo antes posible y conservar el empaque y demás elementos relacionados con la entrega.</p>
+        <p>La situación será evaluada de acuerdo con las circunstancias del caso y las normas de protección al consumidor.</p>
+
+        <h3>6. Reversión del pago</h3>
+        <p>Cuando una compra electrónica cumpla las condiciones previstas legalmente para la reversión del pago, el consumidor podrá solicitarla siguiendo el procedimiento establecido por la legislación colombiana.</p>
+        <p>Entre los casos contemplados legalmente se encuentran, entre otros:</p>
+        <ul>
+          <li>Fraude.</li>
+          <li>Operación no solicitada.</li>
+          <li>Producto no recibido.</li>
+          <li>Producto que no corresponde a lo solicitado.</li>
+          <li>Producto defectuoso.</li>
+        </ul>
+        <p>Cuando corresponda, el consumidor deberá presentar la reclamación dentro del término legal y seguir el procedimiento aplicable ante VANTO y el emisor del instrumento de pago.</p>
+
+        <h3>7. Productos que no cumplen las condiciones para un cambio voluntario</h3>
+        <p>Para los cambios realizados por decisión del cliente y no por garantía o derecho legal, no se aceptarán productos que presenten:</p>
+        <ul>
+          <li>Evidencia de uso.</li>
+          <li>Manchas.</li>
+          <li>Olores fuertes.</li>
+          <li>Daños ocasionados por el consumidor.</li>
+          <li>Alteraciones o modificaciones.</li>
+          <li>Ausencia de etiquetas cuando estas sean necesarias para verificar el producto.</li>
+        </ul>
+        <p>Estas condiciones no limitan ni eliminan los derechos que legalmente correspondan al consumidor por garantía, retracto u otras figuras previstas en la legislación colombiana.</p>
+
+        <h3>8. Procedimiento para solicitar un cambio o devolución</h3>
+        <p>El cliente deberá comunicarse mediante:</p>
+        <p>WhatsApp: 3224381149</p>
+        <p>Correo: informacionvanto@gmail.com</p>
+        <p>Deberá proporcionar:</p>
+        <ol>
+          <li>Nombre completo.</li>
+          <li>Producto que desea cambiar o devolver.</li>
+          <li>Motivo de la solicitud.</li>
+          <li>Fotografías, cuando sean necesarias.</li>
+        </ol>
+        <p>VANTO indicará posteriormente el procedimiento de envío o recogida correspondiente.</p>
+
+        <h3>9. Reembolsos</h3>
+        <p>Cuando corresponda realizar una devolución de dinero, VANTO utilizará el mecanismo que corresponda de acuerdo con el medio de pago utilizado y las condiciones legales aplicables.</p>
+        <p>Los tiempos efectivos de acreditación pueden depender también de la entidad financiera o proveedor de pagos.</p>
+
+        <h3>10. Importante</h3>
+        <p>Las condiciones establecidas en esta política para cambios voluntarios no limitan, reemplazan ni modifican los derechos irrenunciables reconocidos al consumidor por la legislación colombiana.</p>
+        <p>En caso de existir una diferencia entre esta política y una norma de obligatorio cumplimiento, prevalecerá la disposición legal aplicable.</p>
+        <p>Última actualización: 1 de diciembre de 2026</p>
+      </section>
+      <section data-help-content="politica-envios" hidden>
+        <h3>Política de Envíos</h3>
+        <h3>1. Cobertura</h3>
+        <p>VANTO realiza envíos a las ciudades y municipios de Colombia que se encuentren habilitados durante el proceso de compra.</p>
+        <p>La disponibilidad del servicio puede variar dependiendo de la ubicación del cliente y de la cobertura de la empresa transportadora.</p>
+
+        <h3>2. Tiempo de despacho</h3>
+        <p>Una vez confirmado el pago o validado el pedido bajo la modalidad de pago contraentrega, VANTO iniciará la preparación del pedido para su entrega.</p>
+        <p>El tiempo estimado de preparación será de hasta dos (2) días hábiles.</p>
+        <p><strong>Pedidos contraentrega:</strong> Las entregas se realizarán los fines de semana, de acuerdo con la cobertura y disponibilidad de entrega en la ubicación del cliente. VANTO se pondrá en contacto con el comprador para coordinar la fecha y los detalles de la entrega.</p>
+        <p><strong>Pedidos con pago anticipado:</strong> Una vez verificado el ingreso del pago, el pedido será preparado y enviado a través de una empresa transportadora. Los tiempos de transporte y entrega dependerán de la cobertura y los plazos establecidos por la empresa transportadora.</p>
+        <p>Los pedidos realizados en días no hábiles, domingos o festivos podrán comenzar a procesarse el siguiente día hábil.</p>
+
+        <h3>3. Tiempo de entrega</h3>
+        <p>El tiempo estimado de entrega será informado durante el proceso de compra y podrá variar dependiendo de:</p>
+        <ul>
+          <li>Ciudad o municipio.</li>
+          <li>Empresa transportadora.</li>
+          <li>Condiciones climáticas.</li>
+          <li>Estado de las vías.</li>
+          <li>Temporadas de alta demanda.</li>
+          <li>Dificultades de acceso a determinadas zonas.</li>
+          <li>Situaciones de fuerza mayor o caso fortuito.</li>
+        </ul>
+        <p>El plazo total de entrega aplicable será el informado y aceptado por el cliente antes de finalizar la compra. Si no se establece un plazo, se aplicará el término legal supletorio de hasta treinta (30) días calendario desde el día siguiente a la comunicación del pedido.</p>
+
+        <h3>4. Costo del envío</h3>
+        <p>El costo del envío será informado antes de finalizar la compra.</p>
+        <p>Cuando exista una promoción de envío gratis, se indicarán claramente las condiciones para acceder al beneficio.</p>
+
+        <h3>5. Seguimiento</h3>
+        <p>Cuando esté disponible, VANTO proporcionará al cliente un número o enlace de seguimiento para consultar el estado del envío.</p>
+
+        <h3>6. Dirección de entrega</h3>
+        <p>El cliente deberá proporcionar una dirección completa y correcta.</p>
+        <p>VANTO no será responsable por retrasos o dificultades ocasionados por información incorrecta o incompleta proporcionada por el cliente, sin perjuicio de los derechos que puedan corresponderle.</p>
+
+        <h3>7. Intentos de entrega</h3>
+        <p>Si el pedido no puede ser entregado debido a una dirección incorrecta, ausencia reiterada del destinatario u otra causa atribuible al cliente, VANTO podrá comunicarse con el cliente para definir las alternativas disponibles.</p>
+
+        <h3>8. Pedido recibido por una persona diferente</h3>
+        <p>El cliente podrá autorizar a otra persona para recibir el pedido.</p>
+        <p>La persona que reciba el paquete podrá estar sujeta a los mecanismos de identificación utilizados por VANTO o por la empresa transportadora.</p>
+
+        <h3>9. Pedido con novedades</h3>
+        <p>Si el pedido aparece como entregado pero el cliente manifiesta no haberlo recibido, deberá comunicarse con VANTO lo antes posible.</p>
+        <p>VANTO realizará las verificaciones correspondientes con la empresa transportadora.</p>
+
+        <h3>10. Retrasos</h3>
+        <p>Si se presenta un retraso significativo en la entrega, VANTO informará al cliente cuando tenga conocimiento de la situación y gestionará la incidencia con la empresa transportadora.</p>
+        <p>Cuando la legislación otorgue al consumidor el derecho a terminar la compra y obtener la devolución de las sumas pagadas por incumplimiento del plazo de entrega, VANTO aplicará las disposiciones correspondientes.</p>
+
+        <h3>11. Disponibilidad del producto</h3>
+        <p>Si después de realizada una compra se presenta una situación excepcional que impida entregar el producto adquirido, VANTO informará al cliente y procederá conforme a las opciones y derechos establecidos por la legislación colombiana.</p>
+      </section>
+      <section data-help-content="como-comprar" hidden>
+        <h3>Comprar en Vanto es muy fácil</h3>
+        <p>Queremos que disfrutes tu experiencia desde el primer momento. Por eso, hemos diseñado un proceso de compra sencillo para que puedas elegir tus prendas favoritas sin complicaciones.</p>
+        <h3>¿Cómo realizar tu pedido?</h3>
+        <ol>
+          <li><strong>Explora nuestra colección:</strong> descubre nuestros pantalones de drill y cargo y encuentra el estilo que más se adapte a ti.</li>
+          <li><strong>Elige tu producto:</strong> selecciona el modelo, color y talla que deseas. Si tienes dudas, puedes consultar nuestra guía de tallas para tomar la mejor decisión.</li>
+          <li><strong>Agrega al carrito:</strong> añade tus productos al carrito y verifica que las referencias, tallas y cantidades sean correctas.</li>
+          <li><strong>Completa tus datos:</strong> ingresa tu información de contacto y los datos de entrega para que podamos hacer llegar tu pedido.</li>
+          <li><strong>Realiza tu pago:</strong> selecciona uno de los medios de pago disponibles y sigue las indicaciones para completar tu compra.</li>
+          <li><strong>¡Listo!</strong> Una vez confirmado tu pedido, comenzaremos a gestionar su preparación para que puedas recibirlo en la dirección indicada.</li>
+        </ol>
+      </section>
+      <section data-help-content="guia-tallas" hidden>
+        <h3>Encuentra tu talla ideal en Vanto</h3>
+        <p>Queremos que elijas tu pantalón con confianza y disfrutes de un ajuste cómodo desde el primer momento. Por eso, en Vanto ponemos a tu disposición diferentes herramientas para ayudarte a encontrar la talla que mejor se adapte a tus medidas.</p>
+        <h3>Calcula tu talla automáticamente</h3>
+        <p>¿No sabes qué talla elegir? ¡Nosotros te ayudamos!</p>
+        <p>En algunos de nuestros pantalones encontrarás una herramienta diseñada para recomendarte tu talla de acuerdo con tus medidas.</p>
+        <p>Solo necesitas ingresar dos datos:</p>
+        <ul>
+          <li><strong>Medida de cintura (cm):</strong> introduce la medida de tu cintura siguiendo las indicaciones de la ilustración que aparece junto al formulario.</li>
+          <li><strong>Largo de pierna (cm):</strong> mide el largo del pantalón desde la cintura hasta la parte inferior de la bota.</li>
+        </ul>
+        <p>Después, haz clic en el botón Calcular mi talla y nuestro sistema analizará tus medidas para recomendarte la talla más adecuada.</p>
+        <p>¡Así de fácil! Sin complicaciones y sin tener que adivinar qué talla elegir.</p>
+        <h3>Consulta nuestras tablas de medidas</h3>
+        <p>También encontrarás tablas de tallas en las páginas de nuestros productos, donde podrás consultar las medidas correspondientes a cada referencia.</p>
+        <p>Te recomendamos revisar la tabla específica del pantalón que deseas comprar, ya que las medidas y los criterios de ajuste pueden variar entre nuestros modelos clásicos y cargo.</p>
+        <h3>Algunos consejos antes de elegir tu talla</h3>
+        <ul>
+          <li>Utiliza una cinta métrica para obtener medidas más precisas.</li>
+          <li>Toma tus medidas siguiendo las indicaciones y las ilustraciones de cada producto.</li>
+          <li>Consulta siempre la guía correspondiente al modelo que deseas comprar.</li>
+          <li>Si tienes dudas o necesitas ayuda para elegir tu talla, puedes comunicarte con nosotros. Estaremos encantados de orientarte.</li>
+        </ul>
+        <p>En Vanto queremos que encuentres el ajuste perfecto para ti. Elige con confianza y disfruta de tu próximo pantalón favorito.</p>
+      </section>
+      <section data-help-content="medios-pago" hidden>
+        <h3>Paga de forma fácil y segura</h3>
+        <p>En Vanto queremos que tu experiencia de compra sea sencilla de principio a fin. Por eso, ponemos a tu disposición diferentes alternativas para que puedas realizar el pago de tus productos de manera cómoda.</p>
+        <p>Al momento de finalizar tu compra, encontrarás los medios de pago disponibles. Selecciona la alternativa que prefieras y sigue las instrucciones que aparecerán durante el proceso.</p>
+        <h3>¿Tienes dudas sobre cómo realizar tu pago?</h3>
+        <p>No te preocupes. Puedes comunicarte con nuestro equipo de atención y con gusto te orientaremos para que completes tu compra sin inconvenientes.</p>
+      </section>
+      <section data-help-content="envios" hidden>
+        <h3>Llevamos Vanto hasta tu puerta</h3>
+        <p>Queremos que disfrutes de tus prendas favoritas estés donde estés. Por eso, trabajamos para hacer llegar tus pedidos a diferentes ciudades y municipios de Colombia.</p>
+        <h3>Cobertura de envíos</h3>
+        <p>Contamos con cobertura en diferentes destinos del territorio colombiano. Durante el proceso de compra podrás seleccionar tu departamento y municipio entre las opciones disponibles.</p>
+        <p>¿Tu municipio no aparece en la lista? ¡No te preocupes! Comunícate con nosotros y buscaremos una alternativa para hacer llegar tu pedido hasta ti.</p>
+        <h3>Tiempos de entrega</h3>
+        <p>El tiempo de entrega puede variar dependiendo de la ciudad o municipio de destino, la disponibilidad de la transportadora y las condiciones logísticas.</p>
+        <h3>Costo del envío</h3>
+        <p>El valor del envío se informará durante el proceso de compra, de acuerdo con el destino y las condiciones del servicio.</p>
+        <p><strong>Ten presente:</strong> una vez despachado tu pedido, te compartiremos la información correspondiente para que puedas estar pendiente de su llegada.</p>
+      </section>
+      <section data-help-content="seguimiento" hidden>
+        <h3>¡Tu pedido está en camino!</h3>
+        <p>Sabemos que después de realizar una compra lo que más deseas es recibir tus prendas. Por eso, queremos que puedas estar informado sobre el estado de tu pedido.</p>
+        <p>Una vez que tu compra sea confirmada y posteriormente despachada, podrás solicitar información sobre su estado a través de nuestros canales de atención.</p>
+        <h3>¿Quieres consultar tu pedido?</h3>
+        <p>Comunícate con nosotros. Nuestro equipo te ayudará a conocer el estado de tu compra y te brindará la información disponible sobre su entrega.</p>
+        <p>¡En Vanto queremos que disfrutes la experiencia desde que eliges tu prenda hasta que llega a tus manos!</p>
+      </section>
+      <section data-help-content="contactanos" hidden>
+        <h3>Estamos aquí para ayudarte</h3>
+        <p>En Vanto creemos que una buena experiencia de compra también significa contar con alguien que pueda orientarte cuando lo necesites.</p>
+        <p>Si tienes preguntas sobre nuestros productos, tallas, pedidos, envíos o cualquier otro aspecto de tu compra, estaremos encantados de escucharte.</p>
+        <h3>¿En qué podemos ayudarte?</h3>
+        <p>Puedes comunicarte con nosotros a través de los siguientes canales:</p>
+        <ul>
+          <li><strong>WhatsApp:</strong> 3224381149</li>
+          <li><strong>Correo electrónico:</strong> <a href="mailto:informacionvanto@gmail.com">informacionvanto@gmail.com</a></li>
+        </ul>
+        <p>Nuestro objetivo es brindarte una atención cercana, clara y oportuna.</p>
+        <p>¡Gracias por confiar en Vanto!</p>
+      </section>
+    </div>
+  </dialog>
+
+  <div class="overlay" id="overlay" hidden></div>
+
+  <div class="search-panel" id="search-panel" hidden>
+    <div class="search-panel__bar">
+      <input type="search" id="search-input" placeholder="Buscar pantalones de drill, cargo, colores..." autocomplete="off">
+      <button class="icon-btn" id="search-close" aria-label="Cerrar búsqueda">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="search-results" id="search-results"></div>
+  </div>
+
+  <aside class="drawer" id="cart-drawer" aria-hidden="true" aria-labelledby="cart-title">
+    <div class="drawer__head">
+      <h3 id="cart-title">Tu carrito</h3>
+      <button class="icon-btn" id="cart-close" aria-label="Cerrar carrito">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="drawer__body" id="cart-items"></div>
+    <div class="drawer__foot">
+      <div class="cart-total">
+        <span>Subtotal</span>
+        <strong id="cart-total">$80.000 COP</strong>
+      </div>
+      <button class="btn btn--dark btn--full" id="checkout-btn">Continuar...</button>
+    </div>
+  </aside>
+
+  <section class="checkout-screen" id="checkout-screen" hidden aria-labelledby="checkout-title">
+    <div class="checkout-screen__card">
+      <div class="checkout-screen__head">
+        <button class="checkout-back" id="checkout-back" type="button">&larr; Volver al carrito</button>
+        <button class="icon-btn" id="checkout-close" type="button" aria-label="Cerrar compra">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="checkout-screen__content">
+        <p class="eyebrow eyebrow--dark">Datos de entrega</p>
+        <h2 id="checkout-title">Continuar con tu compra</h2>
+        <form id="checkout-form">
+          <div class="checkout-fields">
+            <label>Nombre<input name="nombre" type="text" autocomplete="given-name" required></label>
+            <label>Apellido<input name="apellido" type="text" autocomplete="family-name" required></label>
+            <label>Teléfono de contacto<input name="telefono" type="tel" autocomplete="tel" required></label>
+            <label>Dirección<input name="direccion" type="text" autocomplete="street-address" required></label>
+            <label>Barrio<input name="barrio" type="text" required></label>
+            <label>Departamento
+              <select name="departamento" id="departamento" required>
+                <option value="Bogotá D. C." selected>Bogotá D. C.</option>
+                <option value="Amazonas">Amazonas</option>
+                <option value="Antioquia">Antioquia</option>
+                <option value="Arauca">Arauca</option>
+                <option value="Atlántico">Atlántico</option>
+                <option value="Bolívar">Bolívar</option>
+                <option value="Boyacá">Boyacá</option>
+                <option value="Caldas">Caldas</option>
+                <option value="Caquetá">Caquetá</option>
+                <option value="Casanare">Casanare</option>
+                <option value="Cauca">Cauca</option>
+                <option value="Cesar">Cesar</option>
+                <option value="Chocó">Chocó</option>
+                <option value="Córdoba">Córdoba</option>
+                <option value="Cundinamarca">Cundinamarca</option>
+                <option value="Guainía">Guainía</option>
+                <option value="Guaviare">Guaviare</option>
+                <option value="Huila">Huila</option>
+                <option value="La Guajira">La Guajira</option>
+                <option value="Magdalena">Magdalena</option>
+                <option value="Meta">Meta</option>
+                <option value="Nariño">Nariño</option>
+                <option value="Norte de Santander">Norte de Santander</option>
+                <option value="Putumayo">Putumayo</option>
+                <option value="Quindío">Quindío</option>
+                <option value="Risaralda">Risaralda</option>
+                <option value="San Andrés y Providencia">San Andrés y Providencia</option>
+                <option value="Santander">Santander</option>
+                <option value="Sucre">Sucre</option>
+                <option value="Tolima">Tolima</option>
+                <option value="Valle del Cauca">Valle del Cauca</option>
+                <option value="Vaupés">Vaupés</option>
+                <option value="Vichada">Vichada</option>
+              </select>
+            </label>
+            <label id="municipio-field">Municipio
+              <select name="municipio" id="municipio">
+                <option value="Bogotá" selected>Bogotá</option>
+              </select>
+            </label>
+            <p class="municipality-note">Si tu municipio no aparece en el listado, puedes comunicarte con nosotros para consultar la disponibilidad del servicio.</p>
+            <label class="checkout-fields__wide">Información complementaria <span>(ej: apto, torre ...)</span><input name="informacion" type="text" autocomplete="address-line2"></label>
+          </div>
+          <div class="checkout-summary" aria-label="Resumen del pedido">
+            <div><span>Subtotal</span><strong id="checkout-subtotal">$0 COP</strong></div>
+            <div><span>Valor del envío</span><strong id="checkout-shipping">$0 COP</strong></div>
+            <div class="checkout-summary__total"><span>Total del pedido</span><strong id="checkout-total">$0 COP</strong></div>
+          </div>
+          <label class="payment-field">Método de pago
+            <select name="metodo-pago" required>
+              <option value="contraentrega">Pago contraentrega</option>
+              <option value="linea">Pago en línea</option>
+            </select>
+          </label>
+          <div class="online-payment" id="online-payment" hidden>
+            <div class="online-payment__heading">
+              <svg viewBox="0 0 48 48" aria-hidden="true">
+                <rect x="4" y="9" width="40" height="30" rx="6"/>
+                <path d="M4 18h40M11 31h12"/>
+              </svg>
+              <div>
+                <h3>Elige tu medio de pago en línea</h3>
+                <p>Selecciona el método con el que deseas pagar</p>
+              </div>
+            </div>
+            <div class="online-payment__options">
+              <label class="online-payment-card online-payment-card--nequi">
+                <input type="radio" name="pago-linea" value="Nequi">
+                <span class="online-payment-card__check" aria-hidden="true"></span>
+                <span class="nequi-logo" aria-label="Nequi">Nequi</span>
+                <span>Paga desde Nequi</span>
+              </label>
+              <label class="online-payment-card online-payment-card--breb">
+                <input type="radio" name="pago-linea" value="Bre-B">
+                <span class="online-payment-card__check" aria-hidden="true"></span>
+                <span class="breb-logo" aria-label="Bre-B"><b>Bre</b><i>-</i><em>B</em></span>
+                <span>Paga escaneando el QR</span>
+              </label>
+            </div>
+            <div class="nequi-payment" id="nequi-payment" hidden>
+              <div class="nequi-payment__brand">
+                <span class="nequi-payment__dot"></span>
+                <span class="nequi-payment__logo">Nequi</span>
+                <span>Paga desde Nequi</span>
+              </div>
+              <div class="nequi-payment__details">
+                <span>Número Nequi de Vanto</span>
+                <div class="nequi-payment__number-row">
+                  <strong id="nequi-number">310 257 2167</strong>
+                  <button type="button" id="nequi-copy" class="nequi-payment__copy" aria-label="Copiar número Nequi">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="11" height="11" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+                    <span>Copiar</span>
+                  </button>
+                </div>
+                <div class="nequi-payment__total">Total a pagar: <strong id="nequi-total">$0 COP</strong></div>
+              </div>
+              <div class="nequi-payment__phone" aria-hidden="true">
+                <div class="nequi-payment__phone-screen"><b>Nequi</b></div>
+              </div>
+            </div>
+            <div class="breb-payment" id="breb-payment" hidden>
+              <div class="breb-payment__brand">
+                <span class="breb-payment__dot"></span>
+                <span class="breb-payment__logo"><b>Bre</b><i>-</i><em>B</em></span>
+                <span>Paga escaneando el QR</span>
+              </div>
+              <div class="breb-payment__qr">
+                <img src="img/breb-qr.webp" alt="Código QR de Bre-B">
+                <a class="breb-payment__download" href="img/breb-qr.webp" download="QR-Bre-B-Vanto.webp">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 15v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></svg>
+                  Descargar QR
+                </a>
+              </div>
+              <div class="breb-payment__details">
+                <h4>Escanea el código para pagar desde tu banco</h4>
+                <div class="breb-payment__alias-row">
+                  <strong>@BBMSL20901</strong>
+                  <button type="button" id="breb-copy" class="breb-payment__copy" aria-label="Copiar alias Bre-B">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="11" height="11" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+                    <span>Copiar</span>
+                  </button>
+                </div>
+                <div class="breb-payment__total">Total a pagar: <strong id="breb-total">$0 COP</strong></div>
+              </div>
+              <div class="breb-payment__phone" aria-hidden="true">
+                <div class="breb-payment__phone-qr"></div>
+              </div>
+            </div>
+          </div>
+          <button class="btn btn--dark btn--full" type="submit">Confirmar pedido</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <a class="whatsapp-float" href="https://wa.me/573224381149" target="_blank" rel="noopener noreferrer" aria-label="Chatear con Vanto por WhatsApp" aria-describedby="whatsapp-tooltip">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.198-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.496.099-.198.05-.372-.025-.521-.075-.149-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.247-.694.247-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.999-3.648-.235-.374a9.86 9.86 0 0 1-1.511-5.26c.002-5.45 4.437-9.884 9.888-9.884 2.64.001 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.892 6.992c-.003 5.45-4.437 9.884-9.884 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.334.157 11.89c0 2.096.547 4.142 1.588 5.946L.058 24l6.304-1.654a11.88 11.88 0 0 0 5.684 1.447h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 0 0-3.48-8.412"/>
+    </svg>
+    <span class="whatsapp-float__tooltip" id="whatsapp-tooltip" role="tooltip">¿Necesitas ayuda? Escríbenos</span>
+  </a>
+
+  <script src="js/app.js?v=20261117"></script>
+</body>
+</html>
